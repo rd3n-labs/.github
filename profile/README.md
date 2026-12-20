@@ -6,7 +6,13 @@ A design changes. The engineer records the new dimensions in one chat. A week la
 
 RD3N Labs is where [Nizam Yüksel](https://github.com/rd3n-ai), a mechanical design engineer and founder of the lab, shares tools for problems like this.
 
-## Start with Personal Intelligence Spec
+## BOM as Code
+
+[**BOM as Code**](https://github.com/rd3n-labs/bom-as-code) checks a mechanical bill of materials against your shop rules. In the included belt conveyor example, the AI draft calls for two bends but leaves the press brake out of the process plan. The checker flags that omission and six other errors.
+
+[Compare the draft and the revision](https://github.com/rd3n-labs/bom-as-code#quick-start) · [See the cut plan](https://github.com/rd3n-labs/bom-as-code/blob/main/examples/belt-conveyor/out/cut-plan.md) · [Suggest a shop rule](https://github.com/rd3n-labs/bom-as-code/issues)
+
+## Personal Intelligence Spec
 
 [**Personal Intelligence Spec**](https://github.com/rd3n-labs/rd3n-personal-intelligence) is a way to keep your preferences, decisions and lessons in plain Markdown files. You choose what to share with each assistant. A local tool checks the files without calling an AI model.
 
