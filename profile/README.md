@@ -6,6 +6,17 @@ A design changes. The engineer records the new dimensions in one chat. A week la
 
 RD3N Labs is where [Nizam Yüksel](https://github.com/rd3n-ai), a mechanical design engineer and founder of the lab, shares tools for problems like this.
 
+## Tools to try
+
+Each project below runs locally with Python and includes fictional examples and tests.
+
+| Project | Try this |
+| --- | --- |
+| [Research Validator](https://github.com/rd3n-labs/research-validator) | Break a citation in a research card and see which reference needs review. A person still checks whether the source supports the claim. |
+| [Technical Drawing Agent](https://github.com/rd3n-labs/technical-drawing-agent) | Change a numbered label in an SVG figure and compare it with its reference map. The checker reports static issues for a reviewer. |
+| [Agent Collaboration](https://github.com/rd3n-labs/agent-collaboration) | Edit a draft after review and see the handoff checker flag the stale review. Bring your own agents or human reviewers. |
+| [Engineering Catalog](https://github.com/rd3n-labs/engineering-catalog) | Look up a tube size in a synthetic stock file. See how missing sizes and unreviewed records are handled before adding a part to a BOM. |
+
 ## BOM as Code
 
 [**BOM as Code**](https://github.com/rd3n-labs/bom-as-code) checks a mechanical bill of materials against your shop rules. In the included belt conveyor example, the AI draft calls for two bends but leaves the press brake out of the process plan. The checker flags that omission and six other errors.
